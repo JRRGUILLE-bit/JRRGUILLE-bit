@@ -4,6 +4,8 @@
 
 Computer Engineer based in Montevideo, Uruguay, with experience across service desk, technical and product support, product ownership, and remote IT operations. I focus on methodical troubleshooting, incident resolution, clear documentation, and practical workflow improvement.
 
+[Portfolio](https://jrrguille-bit.github.io/guillermo-barbeito-it/en/) · [Resume (PDF)](https://jrrguille-bit.github.io/guillermo-barbeito-it/Guillermo_Barbeito_CV_IT_2026_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/guillermo-barbeito-040632340/) · [Email](mailto:gbarbeitor@yahoo.com?subject=IT%20opportunity%20-%20GitHub)
+
 - **Currently:** Remote software development and technical support at RyC Consultores (Colombia)
 - **Open to:** IT Support, Technical Support, Product Support, Application Support, Service Desk, and Technical Operations
 - **Languages:** Spanish (native), English (advanced / First Certificate), Portuguese (basic)
