@@ -2,7 +2,7 @@
 
 **IT Support · Product Support · Technical Operations**
 
-Computer Engineer based in Montevideo, Uruguay, with experience across service desk, technical and product support, product ownership, and remote IT operations. I focus on methodical troubleshooting, incident resolution, clear documentation, and practical workflow improvement.
+IT support and technical operations professional based in Montevideo, Uruguay, with experience across service desk, technical and product support, product ownership, and remote IT operations. I focus on methodical troubleshooting, incident resolution, clear documentation, and practical workflow improvement.
 
 [Portfolio](https://jrrguille-bit.github.io/guillermo-barbeito-it/en/) · [Resume (PDF)](https://jrrguille-bit.github.io/guillermo-barbeito-it/Guillermo_Barbeito_CV_IT_2026_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/guillermo-barbeito-040632340/) · [Email](mailto:gbarbeitor@yahoo.com?subject=IT%20opportunity%20-%20GitHub)
 
@@ -34,8 +34,8 @@ Archived operations platform that centralized weather information, mobility plan
 
 ## Repository map
 
-- **Active technical work:** [MENELAO](https://github.com/JRRGUILLE-bit/project-isosceles), [Foundry companion tools](https://github.com/JRRGUILLE-bit/Foundry), and the [bilingual IT portfolio](https://github.com/JRRGUILLE-bit/guillermo-barbeito-it).
-- **Professional audiovisual work:** [Audiovisual portfolio](https://github.com/JRRGUILLE-bit/guillermo-barbeito) and [Nadie te dijo que iba a ser así](https://github.com/JRRGUILLE-bit/Nadie-Publico).
+- **Active technical work:** [MENELAO](https://github.com/JRRGUILLE-bit/project-isosceles), [Foundry companion tools](https://github.com/JRRGUILLE-bit/Foundry), and the [bilingual IT portfolio](https://jrrguille-bit.github.io/guillermo-barbeito-it/en/).
+- **Professional audiovisual work:** [Audiovisual portfolio](https://jrrguille-bit.github.io/guillermo-barbeito/) and [Nadie te dijo que iba a ser así](https://portfolios.tail14416e.ts.net/Nadie-Publico/).
 - **Historical production archives:** [Jona Logística](https://github.com/JRRGUILLE-bit/jona-logistica), [Jona Ensayos](https://github.com/JRRGUILLE-bit/jona-ensayos), [Jona Producción](https://github.com/JRRGUILLE-bit/jona-produccion), and [Scouting La Paz / Las Piedras](https://github.com/JRRGUILLE-bit/scouting-la-paz-las-piedras). These are preserved as documentation and have no live operational workflows.
 - **Implementation fork:** [gualichx-webV2](https://github.com/JRRGUILLE-bit/gualichx-webV2) is an earlier implementation variant; the canonical project is maintained in its [upstream repository](https://github.com/gonzalosellanesvera-art/gualichx-web).
 
