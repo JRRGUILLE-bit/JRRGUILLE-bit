@@ -6,7 +6,7 @@ IT support and technical operations professional based in Montevideo, Uruguay, w
 
 [Portfolio](https://jrrguille-bit.github.io/guillermo-barbeito-it/en/) · [Resume (PDF)](https://jrrguille-bit.github.io/guillermo-barbeito-it/Guillermo_Barbeito_CV_IT_2026_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/guillermo-barbeito-040632340/) · [Email](mailto:gbarbeitor@yahoo.com?subject=IT%20opportunity%20-%20GitHub)
 
-- **Currently:** Remote software development and technical support at RyC Consultores (Colombia)
+- **Currently:** Independent IT services, including remote software maintenance, development and technical support for clients.
 - **Open to:** IT Support, Technical Support, Product Support, Application Support, Service Desk, and Technical Operations
 - **Languages:** Spanish (native), English (advanced / First Certificate), Portuguese (basic)
 
@@ -41,7 +41,7 @@ Archived operations platform that centralized weather information, mobility plan
 
 ## Professional background
 
-- **RyC Consultores:** Software Development & Technical Support — remote
+- **Independent IT services (2025–present):** Operational support, temporary cover and remote technical projects, including RyC Consultores.
 - **Alorica:** Agent / IT Specialist — 2024–2025
 - **Tata Consultancy Services:** Help Desk Agent / Product Specialist — 2023–2024
 - **Tradehelm:** Product Owner — 2016–2018
